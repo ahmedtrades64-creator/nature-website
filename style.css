@@ -1,0 +1,49 @@
+body {
+  background-image: url("forest image.jpg");
+}
+
+h1 {
+  text-align: center;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+h2 {
+  text-align: center;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  padding: 8px;
+  margin-top: 30px;
+  border-radius: 8px;
+}
+
+h3 {
+  text-align: center;
+  background-color: rgba(0,100,0,0.6);
+  color: white;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+p {
+  color: blue;
+  width: 800px;
+  margin: auto;
+}
+
+li {
+  color: blue;
+}
+
+button {
+  background-color: rgba(0,100,0,0.7);
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.buttons {
+  text-align: center;
+}
